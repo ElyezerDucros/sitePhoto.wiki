@@ -10,7 +10,6 @@ In the file httpd-vhosts.conf, add the following lines with your own paramaters:
     </Directory>  
 </VirtualHost>  
 
-Then into you Apache http.conf file, decomment the line if it isn't already the case:
+Then into you Apache http.conf file, decomment the line under "Virtual hosts" if it isn't already the case:
 
-# Virtual hosts
 Include conf/extra/httpd-vhosts.conf
